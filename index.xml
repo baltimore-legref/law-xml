@@ -62,6 +62,10 @@
     <heading>Ballot Initiatives</heading>
     <xi:include href="./us/md/cities/baltimore/ballot-initiatives/2026/index.xml"/>
   </collection>
+  <collection name="us/md/cities/baltimore/board-of-estimates">
+    <heading>Board of Estimates Actions</heading>
+    <xi:include href="./us/md/cities/baltimore/board-of-estimates/2026/index.xml"/>
+  </collection>
   <collection name="us/md/legis/acts">
     <heading>Laws of the Maryland General Assembly</heading>
     <xi:include href="./us/md/legis/laws/2026/index.xml"/>

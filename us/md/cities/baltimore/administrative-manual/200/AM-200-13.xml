@@ -409,22 +409,22 @@
     <text>The Department of Human Resources reserves the right to revise or eliminate this Policy at any time. The City’s Board of Estimates reserves the right to approve proposed policy revisions or eliminations as determined by the Department of Human Resources.</text>
   </para>
   <annotations>
-    <annotation type="History" effective="2017-12-13" display="true">December 13, 2017</annotation>
-    <annotation type="History" effective="2023-12-13" display="true">December 13, 2023</annotation>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-118-1" type="Related Policies"/>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-200-1" type="Related Policies"/>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-200-2" type="Related Policies"/>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-200-13-1" type="Related Policies"/>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-200-13-2" type="Related Policies"/>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-203-2" type="Related Policies"/>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-203-5" type="Related Policies"/>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-204-10" type="Related Policies"/>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-204-14" type="Related Policies"/>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-205-10" type="Related Policies"/>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-228-1" type="Related Policies"/>
-    <annotation doc="City of Baltimore Administrative Manual" path="§AM-301-10" type="Related Policies"/>
-    <annotation type="Related Policies">PM 305 Attendance Standards Policy</annotation>
-    <annotation type="Related Policies">PM 350 Discipline</annotation>
-    <annotation type="Related Policies">PM 370 Performance Evaluations</annotation>
+    <annotation name="history-2017-12-13" type="History" effective="2017-12-13" display="true">December 13, 2017</annotation>
+    <annotation name="history-2023-12-13" type="History" effective="2023-12-13" display="true">December 13, 2023</annotation>
+    <annotation name="related-am-118-1" doc="City of Baltimore Administrative Manual" path="§AM-118-1" type="Related Policies"/>
+    <annotation name="related-am-200-1" doc="City of Baltimore Administrative Manual" path="§AM-200-1" type="Related Policies"/>
+    <annotation name="related-am-200-2" doc="City of Baltimore Administrative Manual" path="§AM-200-2" type="Related Policies"/>
+    <annotation name="related-am-200-13-1" doc="City of Baltimore Administrative Manual" path="§AM-200-13-1" type="Related Policies"/>
+    <annotation name="related-am-200-13-2" doc="City of Baltimore Administrative Manual" path="§AM-200-13-2" type="Related Policies"/>
+    <annotation name="related-am-203-2" doc="City of Baltimore Administrative Manual" path="§AM-203-2" type="Related Policies"/>
+    <annotation name="related-am-203-5" doc="City of Baltimore Administrative Manual" path="§AM-203-5" type="Related Policies"/>
+    <annotation name="related-am-204-10" doc="City of Baltimore Administrative Manual" path="§AM-204-10" type="Related Policies"/>
+    <annotation name="related-am-204-14" doc="City of Baltimore Administrative Manual" path="§AM-204-14" type="Related Policies"/>
+    <annotation name="related-am-205-10" doc="City of Baltimore Administrative Manual" path="§AM-205-10" type="Related Policies"/>
+    <annotation name="related-am-228-1" doc="City of Baltimore Administrative Manual" path="§AM-228-1" type="Related Policies"/>
+    <annotation name="related-am-301-10" doc="City of Baltimore Administrative Manual" path="§AM-301-10" type="Related Policies"/>
+    <annotation name="related-pm-305" type="Related Policies">PM 305 Attendance Standards Policy</annotation>
+    <annotation name="related-pm-350" type="Related Policies">PM 350 Discipline</annotation>
+    <annotation name="related-pm-370" type="Related Policies">PM 370 Performance Evaluations</annotation>
   </annotations>
 </section>
